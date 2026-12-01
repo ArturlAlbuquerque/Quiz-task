@@ -5,7 +5,4 @@ import { defineConfig } from 'vite';
 export default defineConfig({
   base: '/Quiz-task/',
   plugins: [react()],
-  build: {
-    outDir: 'docs',
-  },
 });
